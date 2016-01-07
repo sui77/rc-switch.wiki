@@ -7,6 +7,11 @@
   * Pollin Funk-Dimmer HouseLight FD-UP001 - Protocol:1 / BitLength:24 - ([Link](http://www.pollin.de/shop/dt/NjY0OTQ0OTk-/Haustechnik/Installationsmaterial/Schalter_Steckdosen/Funk_Dimmer_HouseLight_FD_UP001.html))
   * Conrad RSL88R/B - Protocol:2 / BitLength:32 - ([Link](http://www.conrad.de/ce/de/product/646608/))
   * Elro Home Control Funk Set - Protocol:1 / BitLength:24 - ([Link](http://www.home4u-store.com/product_info.php?products_id=5948))
+  * Brennenstuhl Comfort RCS 1000N - Protocol:1 / BitLength:24 - (Available from Amazon in different countries)
+
+## Italy
+
+  * Arendo - Protocol:1 / BitLength:24 - ([Link](http://www.amazon.it/gp/product/B00W9NKOEI?tag=hacker-21))
 
 ## UK
   * Socket + Remote starting at £5: [Link](http://www.maplin.co.uk/productsearch?criteria=remote+controlled+mains+sockets)
