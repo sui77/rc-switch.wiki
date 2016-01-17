@@ -8,7 +8,7 @@
   * Conrad RSL88R/B - Protocol:2 / BitLength:32 - ([Link](http://www.conrad.de/ce/de/product/646608/))
   * Elro Home Control Funk Set - Protocol:1 / BitLength:24 - ([Link](http://www.home4u-store.com/product_info.php?products_id=5948))
   * Brennenstuhl Comfort RCS 1000N - Protocol:1 / BitLength:24 - (Available from Amazon in different countries)
-  * EasyHome GT-FSI-07 / GT-9000 - Protocol:4 or 5 / BitLength:24 - (Available about once a year from Aldi Süd)
+  * Globaltronics GT-FSI-07 / GT-9000 - Protocol:4 or 5 / BitLength:24 - (Available as "EasyHome Funksteckdosen-Set" about once a year from Aldi Süd)
 
 ## Italy
 
