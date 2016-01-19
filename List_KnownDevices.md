@@ -27,3 +27,4 @@
   * Comen SD-UN2-RF
   * !MRC03
   * SilverCREST 53117
+  * SilverCrest RC DS1 4001-A FR 3726 (Wireless Socket Set); Remote control RCT DS1 AAA-A 3726; Sockets RCR DS1 3711-A IP20 FR 3726; Protocol: 4 or 5 [details](https://github.com/sui77/rc-switch/pull/11); BitLength: 24; SilverCrest is a brand of the Lidl stores; sold in the Czech Republic and probably also Germany, Slovakia, Poland, ...
