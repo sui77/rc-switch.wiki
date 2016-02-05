@@ -16,7 +16,7 @@
 
 ## Spain
 
-  * Three plug packet from Alcampo / Auchan (15€). Addresses are pre-configured. PulseLength = 184 ([code example](https://github.com/CRM-UAM/automatismos-del-local/blob/master/Enchufes-RF/enciende_apaga_enchufes/enciende_apaga_enchufes.ino))
+  * Three plug packet from Alcampo / Auchan (15€). Addresses come hard-coded. BitLength:24, PulseLength = 184 ([code example](https://github.com/CRM-UAM/automatismos-del-local/blob/master/Enchufes-RF/enciende_apaga_enchufes/enciende_apaga_enchufes.ino))
 
 ## UK
   * Socket + Remote starting at £5: [Link](http://www.maplin.co.uk/productsearch?criteria=remote+controlled+mains+sockets)
