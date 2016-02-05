@@ -14,6 +14,10 @@
 
   * Arendo - Protocol:1 / BitLength:24 - ([Link](http://www.amazon.it/gp/product/B00W9NKOEI?tag=hacker-21))
 
+## Spain
+
+  * Three plug packet from Alcampo / Auchan (15€). Addresses are pre-configured. PulseLength = 184 ([code example](https://github.com/CRM-UAM/automatismos-del-local/blob/master/Enchufes-RF/enciende_apaga_enchufes/enciende_apaga_enchufes.ino))
+
 ## UK
   * Socket + Remote starting at £5: [Link](http://www.maplin.co.uk/productsearch?criteria=remote+controlled+mains+sockets)
   * Rolson 60027 (SC2262) ([Link](http://www.amazon.co.uk/Rolson-60027-Remote-Controlled-Socket/dp/B001B4RE4O))
