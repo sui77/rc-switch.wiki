@@ -25,6 +25,7 @@
 
 ## Netherlands
   * Velleman WRS3B  Protocol:1 / BitLength:24
+  * Eurodomest 972080 3 sockets + remote (Protocol: 1 / BitLength:24) at €9,95: [Link](http://www.action.nl/schakelset-afstandsbediening-4dlg-rand-aarde)
 
 ## unknown / no specific Country
   * RM-RFDIMMER-1CH-12V - Protocol:1 / BitLength:24 - ([Link](http://www.alibaba.com/product-gs/385985544/led_RF_dimmer_controller.html))
