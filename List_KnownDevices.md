@@ -18,6 +18,9 @@
 
   * Three plug packet from Alcampo / Auchan (15€). Addresses come hard-coded. BitLength:24, PulseLength = 184 ([code example](https://github.com/CRM-UAM/automatismos-del-local/blob/master/Enchufes-RF/enciende_apaga_enchufes/enciende_apaga_enchufes.ino))
 
+## Sweden
+  * Three plug packet + remote, FHT-7901, from Kjell & Company. Protocol:1, PulseLength = 150
+
 ## UK
   * Socket + Remote starting at £5: [Link](http://www.maplin.co.uk/productsearch?criteria=remote+controlled+mains+sockets)
   * Rolson 60027 (SC2262) ([Link](http://www.amazon.co.uk/Rolson-60027-Remote-Controlled-Socket/dp/B001B4RE4O))
