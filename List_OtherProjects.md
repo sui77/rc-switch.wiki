@@ -12,7 +12,7 @@ Openplacos is an open source project for home automation, aquariophily and indoo
 * [OpenPyro](http://blog.openpyro.com/):
 OpenPyro system takes transient place between massive professional systems for pyromusical shows and the various low-cost amateur fireworks systems. 
 
-* [APDuino](http://apduino.org)
+* [APDuino](http://apduino.com)
 
 * [ESP Framework](https://bitbucket.org/bachi76/esp8266-framework): The ESP Framework offers base libraries and web components for the ESP8266 platform. 
 
