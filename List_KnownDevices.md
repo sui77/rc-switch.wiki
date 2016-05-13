@@ -9,6 +9,7 @@
   * Elro Home Control Funk Set - Protocol:1 / BitLength:24 - ([Link](http://www.home4u-store.com/product_info.php?products_id=5948))
   * Brennenstuhl Comfort RCS 1000N - Protocol:1 / BitLength:24 - (Available from Amazon in different countries)
   * Globaltronics GT-FSI-07 / GT-9000 - Protocol:4 or 5 / BitLength:24 - (Available as "EasyHome Funksteckdosen-Set" about once a year from Aldi Süd)
+  * Goodbay "Funksteckdose NK Funk II", available at ebay or amazon, details see [here](https://github.com/sui77/rc-switch/wiki/Codesend-to-Goodbay-Plugs).
 
 ## Italy
 
