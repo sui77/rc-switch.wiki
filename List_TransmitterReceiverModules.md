@@ -1,7 +1,8 @@
 ## China || Hong Kong
 (takes a couple of days to deliver but is really cheap)
-  * http://www.seeedstudio.com/depot/index.php?main_page=product_reviews_info&cPath=139_140&products_id=127
+  * [AliExpress](http://www.aliexpress.com): search for "Arduino 433" or "RF Link kit
   * eBay: search for "Arduino 433" or "RF Link kit"
+  * https://www.seeedstudio.com/item_detail.html?p_id=127
 
 ## Germany
   * http://www.watterott.com/de/RF-Link-2400bps-Empfaenger-434MHz
