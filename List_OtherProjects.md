@@ -17,3 +17,5 @@ OpenPyro system takes transient place between massive professional systems for p
 * [ESP Framework](https://bitbucket.org/bachi76/esp8266-framework): The ESP Framework offers base libraries and web components for the ESP8266 platform. 
 
 * [Ninjablocks/433Utils](https://github.com/ninjablocks/433Utils)
+
+* [xkonni/raspberry-remote](https://github.com/xkonni/raspberry-remote): Offers a binary for easy command line access and features a webinterface for easy access on mobile or desktop devices.
