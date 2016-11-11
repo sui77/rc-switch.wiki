@@ -2,17 +2,17 @@
 
 Goodbay plugs are also working with rcswitch, here are the raw codes ("read" with RFSniff):
 
-1 On 83029
-1 Of 83028
+\#1  
+On 83029, Off 83028
 
-2 Of 86101
-2 On 86100
+\#2  
+On 86101, Off 86100
 
-3 Of 70741
-3 Of 70740
+\#3  
+On 70741, Off 70740
 
-4 On 21589
-4 Of 21588
+\#4  
+On 21589, Off 21588
 
 
 
