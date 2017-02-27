@@ -9,5 +9,5 @@
   * [Hack an existing remote](HowTo_HackRemoteControl)
   * [List of known devices](List_KnownDevices)
 
-**Background information.**
+**Background information**
   * [Line Coding](KnowHow_LineCoding)
