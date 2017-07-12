@@ -24,9 +24,9 @@
   * Three plug packet + remote, FHT-7901, from Kjell & Company. Protocol:1, PulseLength = 150
 
 ## UK
-  * Energenie: 4 sockets + remote around £22 ([Link]https://www.amazon.co.uk/Energenie-Remote-Control-Sockets-Pack/dp/B004A7XGH8)
-  * Status: 3 Sockets + Remote around £14: [Link](https://www.amazon.co.uk/Status-Remote-Control-Socket-Pack/dp/B003XOXAVG/)
-  * Socket + Remote starting at £5: ([Link]http://www.maplin.co.uk/productsearch?criteria=remote+controlled+mains+sockets)
+  * Energenie: 4 sockets + remote around £22 ([Link](https://www.amazon.co.uk/Energenie-Remote-Control-Sockets-Pack/dp/B004A7XGH8))
+  * Status: 3 Sockets + Remote around £14: ([Link](https://www.amazon.co.uk/Status-Remote-Control-Socket-Pack/dp/B003XOXAVG/))
+  * Socket + Remote starting at £5: ([Link](http://www.maplin.co.uk/productsearch?criteria=remote+controlled+mains+sockets))
   * Rolson 60027 (SC2262) ([Link](http://www.amazon.co.uk/Rolson-60027-Remote-Controlled-Socket/dp/B001B4RE4O))
   * Proteam HO1853 ([Link](http://www.amazon.co.uk/Proteam-HO1853-Set-Remote-Sockets/dp/B0029Z9YUQ))
 
