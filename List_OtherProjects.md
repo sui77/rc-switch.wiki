@@ -1,6 +1,6 @@
 # Other projects using the rc-switch libary
 
-*[Wireless Power Outlets](https://timleland.com/wireless-power-outlets/)
+* [Wireless Power Outlets](https://timleland.com/wireless-power-outlets/)
 Control Etekcity power outlets from a Raspberry Pi
 
 * [funkcontrol-over-net](http://code.google.com/p/funkcontrol-over-net/):
