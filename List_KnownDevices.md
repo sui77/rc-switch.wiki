@@ -1,6 +1,7 @@
 ## France
   * "phenix YC-4000S" outlets ([Link](http://www.rueducommerce.fr/m/ps/mpid:MP-6DD9BM3439380#moid:MO-6DD9BM5251037))
   * Auchan FHT-7901, from Kjell & Company. Protocol:1, PulseLength = 150
+  * Electro depot, "vivanco", Protocol:3
 
 ## Germany
   * Conrad 646443 outlet sockets / RSL366R - Protocol:1 / BitLength:24 - ([Link](http://www.conrad.de/ce/de/product/646452/))
