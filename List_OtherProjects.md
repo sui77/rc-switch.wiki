@@ -1,5 +1,8 @@
 # Other projects using the rc-switch libary
 
+* [Amazon Echo Enabled Wireless Power Outlets](https://github.com/dbudwin/RoboHome-ESP8266):
+Control RF enabled power outlets from an ESP8266 or Arduino using an Amazon Echo.
+
 * [Wireless Power Outlets](https://timleland.com/wireless-power-outlets/)
 Control Etekcity power outlets from a Raspberry Pi
 
