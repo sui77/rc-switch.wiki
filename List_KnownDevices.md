@@ -23,6 +23,7 @@
 
 ## Sweden
   * Three plug packet + remote, FHT-7901, from Kjell & Company. Protocol:1, PulseLength = 150
+  * Three plug packet + remote, Art. 50987, from Kjell & Company. Protocol:4, BitLength:24, PulseLength = 380
 
 ## Switzerland
   * Steffen POWER - Protocol:1 / BitLength: 24 / PulseLength: 310 - ([Link](https://www.steffen.ch/ProductContentPageServlet?key=GRUPPE&value=3550))
