@@ -102,7 +102,9 @@ Status brand units learn their RF codes each time they are powered on. When powe
    mySwitch.send("001010011001111101011011");
 ```
 
-## Type E: like ProElec (sold bt RS in the UK) are factory set with codes but can learn new codes if you transmit the new code when power is first applied. You will notice the LED flashes for the first 3-5 seconds that power is applied. During this time send a 433mHz signal and the unit will learn the code. The 433mHz signal must be from a ProElect remote once programmed the unit will power on and off via the code used to program the unit at power on time. There is no need to program the off code the unit will derive the off code from the on code.
+## Type E: ProElec 
+
+This brand is sold by RS compoents in the UK are factory set with codes but can learn new codes if you transmit the new code when power is first applied. You will notice the LED flashes for the first 3-5 seconds that power is applied. During this time send a 433mHz signal and the unit will learn the code. The 433mHz signal must be from a ProElect remote once programmed the unit will power on and off via the code used to program the unit at power on time. There is no need to program the off code the unit will derive the off code from the on code.
 
 ```C
     mySwitch.setProtocol(1);
