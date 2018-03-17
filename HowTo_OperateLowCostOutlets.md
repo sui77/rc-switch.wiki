@@ -91,28 +91,37 @@ void loop() {
     RCSwitch::switchOn('a', 1, 2);
 
 
-## Type D: like Status brand learn there RF codes each time they are powered on. When power is applied to these units the first time they boot into a programming mode and wait for a 433mHz signal. When received they unit can be controlled with the codes programmed.  There is no need to program the off code the unit will derive the off code from the on code.
+## Type D: Status
 
+Status brand units learn their RF codes each time they are powered on. When power is applied to these units the first time they boot into a programming mode and wait for a 433mHz signal. When received they unit can be controlled with the codes programmed.  There is no need to program the off code the unit will derive the off code from the on code.
+
+```C
    mySwitch.setProtocol(1);
    mySwitch.setPulseLength(306); 
    mySwitch.setRepeatTransmit(7);
    mySwitch.send("001010011001111101011011");
+```
 
-## Type E like ProElec (sold bt RS in the UK) are factory set with codes but can learn new codes if you transmit the new code when power is first applied. You will notice the LED flashes for the first 3-5 seconds that power is applied. During this time send a 433mHz signal and the unit will learn the code. The 433mHz signal must be from a ProElect remote once programmed the unit will power on and off via the code used to program the unit at power on time. There is no need to program the off code the unit will derive the off code from the on code.
+## Type E: like ProElec (sold bt RS in the UK) are factory set with codes but can learn new codes if you transmit the new code when power is first applied. You will notice the LED flashes for the first 3-5 seconds that power is applied. During this time send a 433mHz signal and the unit will learn the code. The 433mHz signal must be from a ProElect remote once programmed the unit will power on and off via the code used to program the unit at power on time. There is no need to program the off code the unit will derive the off code from the on code.
 
+```C
     mySwitch.setProtocol(1);
     mySwitch.setPulseLength(175);
     mySwitch.setRepeatTransmit(7);
     mySwitch.send("010101010001010100110011");
+```
 
 ## Slampher these in light sockets made by Sonoff can be controlled via 433mHz they can be programmed to respond to 433mHz control units. I could not get the remote that came with my Slampher to work reliably, however, the Funry codes (see below) worked fine.
 
 ## Funry" these light switches can be controlled via 433mHz
 
+```C
     mySwitch.setProtocol(1);
     mySwitch.setPulseLength(250);
     mySwitch.setRepeatTransmit(7);
     mySwitch.send(8989656, 24);
+```
+
 
 #Improving Range and Reliability
 There are 3 important factors for the range of any 433mHz transmitter/receiver pair
