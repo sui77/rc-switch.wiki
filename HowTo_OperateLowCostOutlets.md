@@ -135,7 +135,7 @@ Its a bit confusing as the units can learn >1 code for each function e.g. you ca
 ```
 
 
-#Improving Range and Reliability
+# Improving Range and Reliability
 There are 3 important factors for the range of any 433mHz transmitter/receiver pair
 
 1. Transmitter antenna, the small 433mHz transmitter with onboard antennas have a range of around 10m. This can be increased with an air core antenna. Basically a length of single strand solid copper wire with around 17 turns and a few cms each side. I had issued with range on some old Status units and adding this simple wire antenna to my set up allowed be to cover 2 floors of the house, the stock antenna had trouble covering one large room! More Info here http://forum.elektor.com/download/file.php?id=2428034&sid=e5435be69d352a5ba6e669d3b676cd25
