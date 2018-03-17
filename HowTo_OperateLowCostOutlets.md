@@ -113,9 +113,19 @@ This brand is sold by RS compoents in the UK are factory set with codes but can 
     mySwitch.send("010101010001010100110011");
 ```
 
-## Slampher these in light sockets made by Sonoff can be controlled via 433mHz they can be programmed to respond to 433mHz control units. I could not get the remote that came with my Slampher to work reliably, however, the Funry codes (see below) worked fine.
+## Slampher 
 
-## Funry" these light switches can be controlled via 433mHz
+Made my Sonoff. These units can be linked via wifi to a Sonoff Phone app, which supports Alexa and Google home. The units also support 433mHz control. The unit is an E27 male to female light socket. Shipped with no 433mHz codes they can be programmed to respond to 433mHz control units. I could not get the remote that came with my Slampher to work reliably, however, the Funry codes (see below) worked fine. The firmware on these devices uses a proprietary protocol for the Wifi control but there is a range of open source firmware e.g. with MQTT support and support for device polling - you can ask the switch if its on or off! Excellent. Alas the 433mHz support is very basic a SINGLE code for toggling ON and OFF. I used a repeating transmit code to ensure my command gets through for my application which is a simple dawn/dusk use case
+
+## Funry
+
+A nice range of low cost, high spec light switches. Make sure you purchase the model for your region. E.g. in the UK we do not have LIVE / NEUTRAL in light switches only a switches live. Amazingly Funry support this as well as the traditional EU and US wiring/voltage schemes. Better still these light switches can be controlled via 433mHz with separate codes for ON and OFF - Ideal where you have a mix of automation and human operation of the same switch. The user guide is not great for these switches, you have to hold down the switch to program when the light is off:
+
+ 1. beep On code 
+ 1. beeps Off code
+ 1. beeps Clear codes
+
+Its a bit confusing as the units can learn >1 code for each function e.g. you can have 3 different remotes all capable of powering on the switch! Useful perhaps, confusing definately ;)
 
 ```C
     mySwitch.setProtocol(1);
