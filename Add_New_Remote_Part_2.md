@@ -20,6 +20,33 @@
 1. rc-switch/RCSwitch.cpp `unsigned long long RCSwitch::getReceivedValue() {`✓
 1. rc-switch/RCSwitch.cpp `unsigned long long code = 0;`✓
 1. rc-switch/RCSwitch.cpp `unsigned long long RCSwitch::nReceivedValue = 0;`✓ 
+1. When I ran the code I notice that the send code would not compile as in my modified version of the library the signature of the functions had changed and the long long was not supported by Serial.print so I change my version of the program
+
+Code from Send test 
+```
+#include <RCSwitch.h>
+RCSwitch mySwitch = RCSwitch();
+void setup() {
+  Serial.begin(9600);
+   // Transmitter is connected to Arduino Pin #10  
+  mySwitch.enableTransmit(10); 
+}
+
+void loop() {
+  mySwitch.setProtocol(1); // Test with working receiver just to validate Transmitter is working
+  mySwitch.setPulseLength(175);
+  mySwitch.setRepeatTransmit(7);
+  mySwitch.send("010001010001010111001100");
+  delay(2000);
+  // Test code for new protocol 7
+  mySwitch.setPulseLength(605);
+  mySwitch.setProtocol(7);
+  mySwitch.setRepeatTransmit(7);
+  mySwitch.send(4315972465486250 ,53);
+  delay(20000);
+  mySwitch.send(4315972465486165 ,53);   
+}
+```
 
 
 
