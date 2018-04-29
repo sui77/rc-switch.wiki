@@ -111,6 +111,35 @@ Where
 3. { 1, 2  } the high and low multiple of the pulses that represent a zero 
 4. { 1, 1  } the high and low multiple of the pulses that represent a one
 
-That's the Analysis complete we now have enough to update the library to support this remote.
+That's the Analysis complete we now have enough to update the library to support this remote. If you want to understand more you can do the further analysis: I pasted the 4 data sample for the Switch 1 ON into a new spreadsheet and decoded the signal being transmitted by the original remote in binary:
+
+1111010101010101101010100101101010100110100101100110 
+1111010101010101101010100101101010100110100101100110 
+1111010101010101101010100101101010100110100101100110 
+1111010101010101101010100101101010100110100101100110 
+
+Doing the same for Switch 1 OFF command:
+
+1111010101010101101010100101101010100110100101010101
+1111010101010101101010100101101010100110100101010101
+1111010101010101101010100101101010100110100101010101
+1111010101010101101010100101101010100110100101100110 (Look's like I pressed ON!)
+
+1111010101010101101010100101101010100110100101010101 is 4315972465486165 in decimal
+
+That is how I decoded Switch One and Off. But how did I get from the sampled data to a string of 1s and 0s?
+
+Summary of Spreadsheet Approach used
+
+1. Paste capture serial data into Sheet
+1. Text to Column, comma delimited
+1. Copy paste generated row of timing data (Transposed to column) -Column D in the example below
+1. Mask out items before first and last >16000 values
+1. Label Timings as high and low (Column E) in the example below
+1. Used threshold logic which evaluates to "0","1" or "" and only rendered 1 or 1 on the Low transition as this is a zero crossing encoding =IF(AND(E51="L",D51>1000),"0",IF(AND(E51="L",D51<700),"1",""))
+1. Copy the generated bits including spaces
+1. Paste Values, Transpose, Skip blanks
+1. Copy resulting row of 1's and 0's into Notepad++
+1. Strip tabs to get the binary number
 
 
