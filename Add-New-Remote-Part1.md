@@ -8,6 +8,10 @@ If you have run the Example receiver programs that come with the RCSwitch librar
 4. I tend to use the really cheap units for my project - I buy 10 transmitter/receiver pairs for $2.50 on AliExpress / eBay. I and I have some of the more expensive 3.3v boards and some crystal based boards like the WL101-341/331. 
 5. As with all electronic / computer work check that the receiver/transmitter boards are working. It's not unknown to get a duff board or damage a good one by wiring it wrong! So buying a batch of the cheap ones makes sense!
 6. Try ALL the RF remote you have in your house, even ones that you do not want to automate. This will let you validate you have working hardware and software, even if its just a simple receiver.
+7. Open up the remote for your device and look for parts labelled 433mHz (stickers, chips, PCBs) or 315mHz. Most units are 433mHz and can be decoded using the standard library. If you have 315mHz unit just change the hardware the software is the same.
+
+## Grabbing Codes for your Unsupported Remote
+If you have a remote that is not recognised by RCSwitch and you have checked through each of the concerns above, it may be your remote uses a protocol that is not supported by RCSwitch. This section will explain how to grab the code, decode it and part 2 covers updating the library and checking it work with your new remote!
 
 
 
