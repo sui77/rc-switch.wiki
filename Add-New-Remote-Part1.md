@@ -1,7 +1,7 @@
 # Adding a new Remote
 Before you start adding support for your device to the library there are some checks to make: Run the Example receiver programs (Receive Demo Simple and Receive Demo Advanced) that come with the RCSwitch library examples. If you get no output it is worth checking a few common concerns.
 
-## Common Concerns when you start off with RF remote and RCSwitch
+## Before you Start, Checklist
 1. I've had a cheap wireless doorbell that was not recognised by the sample receiver programs. I was using a cheap receiver without a crystal. I ran the first reception test with a crystal-based receiver the WL101-341/331 and the sample receiver would now detect the transmission!
 2. Upgrade antenna on the receiver and transmitter boards. You can purchase the antenna. You must get the ones for 433mHz or 315mHz they are different! You can make one in a few minutes using a bit of wire! See this article http://forum.elektor.com/download/file.php?id=2428034&sid=e5435be69d352a5ba6e669d3b676cd25 or this post http://www.instructables.com/id/433-MHz-Coil-loaded-antenna/
 3. Check the Power you are supplying to the receiver board and the transmitter some are 3.3V others 5V so check this!
