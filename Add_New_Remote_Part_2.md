@@ -20,7 +20,71 @@
 1. rc-switch/RCSwitch.cpp `unsigned long long RCSwitch::getReceivedValue() {`✓
 1. rc-switch/RCSwitch.cpp `unsigned long long code = 0;`✓
 1. rc-switch/RCSwitch.cpp `unsigned long long RCSwitch::nReceivedValue = 0;`✓ 
-1. When I ran the code I notice that the send code would not compile as in my modified version of the library the signature of the functions had changed and the long long was not supported by Serial.print so I change my version of the program
+1. When I ran the code I notice that the send code would not compile as in my modified version of the library the signature of the functions had changed and the long long was not supported by Serial.print so I changed my version of the program
+
+I uploaded my changes to my copy of the RCSwitch that I'm testing https://github.com/frownbreaker/rc-switch
+The only changes are rc-switch/RCSwitch.h, and rc-switch/RCSwitch.cpp 
+
+# Testing Reception
+### ReceiveDemo_Advanced
+(No Output) When I run the example ReceiveDemo_Advanced it receives protocol1 but not my new protocol 7 (no output) 
+### ReceiveDemo_Simple
+ (needed minor to print some output only one number matches manual decode)
+If I compile the example ReceiveDemo_Simple Serial.print conversion is flagged as ambiguous. I tried `Serial.print(static_cast<  long long >(mySwitch.getReceivedValue()) );` but that would not compile though `Serial.print(static_cast<  long >(mySwitch.getReceivedValue()) );` does. I put in some code to provide the output.
+### Sample output
+Comments using Remote that I want to capture / transmit with the value output 4315972465486165 matches the manual calculation but the 4315972465486250 does not.
+```
+Data from WL101-341/331 receiver 
+Received 4315972465486250 / 52bit Protocol: 7 Button 1 ON
+Received 4315972465486165 / 52bit Protocol: 7 Button 1 OFF (Matches Manual Calc!)
+Received 4315972465432234 / 52bit Protocol: 7 Button 2 ON
+Received 4315972465432149 / 52bit Protocol: 7 Button 2 OFF
+Received 4315972465239466 / 52bit Protocol: 7 Button 3 ON
+Received 4315972465239381 / 52bit Protocol: 7 Button 3 OFF
+Received 4315972465157546 / 52bit Protocol: 7 Button 4 ON
+Received 4315972465157461 / 52bit Protocol: 7 Button 4 OFF
+Data from second cheaper receiver (seems to match the previos reception tests)...
+Received 4315972465486250 / 52bit Protocol: 7 Button 1 ON
+Received 4315972465486165 / 52bit Protocol: 7 Button 1 OFF (Matches Manual Calc!)
+Received 4315972465432234 / 52bit Protocol: 7 Button 2 ON
+Received 4315972465432149 / 52bit Protocol: 7 Button 2 OFF
+Received 4315972465239466 / 52bit Protocol: 7 Button 3 ON
+Received 4315972465239381 / 52bit Protocol: 7 Button 3 OFF
+Received 4315972465157546 / 52bit Protocol: 7 Button 4 ON
+Received 4315972465157461 / 52bit Protocol: 7 Button 4 OFF
+```
+### Modifed ReceiveDemo_Simple 
+```
+#include <RCSwitch.h>
+RCSwitch mySwitch = RCSwitch();
+
+void setup() {
+  Serial.begin(9600);
+  mySwitch.enableReceive(0);  // Receiver on interrupt 0 => that is pin #2
+}
+
+void loop() {
+  if (mySwitch.available()) {   
+    int value = mySwitch.getReceivedValue();   
+    if (value == 0) {
+      Serial.print("Unknown encoding");
+    } else {
+/*   Serial.print("Received (Cast long) ");
+      Serial.print(static_cast<  long >(mySwitch.getReceivedValue()) );
+*/   Serial.print("Received ");
+      uint64_t xx = mySwitch.getReceivedValue()/1000000000ULL;
+      if (xx >0) Serial.print((long)xx);
+      Serial.print((long)(mySwitch.getReceivedValue() - xx*1000000000));
+      Serial.print(" / ");
+      Serial.print( mySwitch.getReceivedBitlength() );
+      Serial.print("bit ");
+      Serial.print("Protocol: ");
+      Serial.println( mySwitch.getReceivedProtocol() );
+    }
+    mySwitch.resetAvailable();
+  }
+}
+```
 
 Code from Send test 
 ```
@@ -42,9 +106,9 @@ void loop() {
   mySwitch.setPulseLength(605);
   mySwitch.setProtocol(7);
   mySwitch.setRepeatTransmit(7);
-  mySwitch.send(4315972465486250 ,53);
+  mySwitch.send(4315972465486250 ,52);
   delay(20000);
-  mySwitch.send(4315972465486165 ,53);   
+  mySwitch.send(4315972465486165 ,52);   
 }
 ```
 
