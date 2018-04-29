@@ -88,9 +88,9 @@ As you can see these numbers from the scanning program provide an insight into t
 14. Finally, sort the numbers from the sample. You will see a few big numbers much larger than the others. In my samples, these values were all just over >16000. 
 15. Working down the sorted numbers you will see larger groups of numbers of roughly the same size. In my case they are all whole number multiples in the data were 1,2 and 28. E.g. the large numbers just over 16,000 were 28 times the size of the smallest number. So what do these 3 type of number mean? We are looking for three types of data
 
-   1. "Synch" Signal
-   2. "1" Signal
-   3. "0" Signal
+*"Synch" Signal
+*"1" Signal
+*"0" Signal
 
 Each represented by whole number multiple of the pulse length of 605 µs. 
 16. So we have identified the encoding 
