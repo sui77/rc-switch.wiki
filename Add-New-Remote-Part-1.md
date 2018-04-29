@@ -10,7 +10,7 @@ Before you start adding support for your device to the library there are some ch
 6. Try ALL the RF remotes you have in your house, even ones that you do not want to automate. This will let you validate you have working hardware and software, even if its just the example simple receiver.
 7. Open up the remote for your device and look for parts labelled 433mHz (crystals, stickers, chips, PCBs) or 315mHz. Most units are 433mHz and can be decoded using the standard library. If you have a 315mHz unit change the hardware the software is the same. Check the packing/instructions and look online for your model to see what the specification of the transmitter is.
 
-## Grabbing Codes for your Unsupported Remote
+## Overview of Approach
 If you have a remote that is not recognised by RCSwitch and you have checked through each of the concerns above, it may be your remote uses a protocol that is not supported by RCSwitch. This section will explain how to add support for your device to the library its a 2 stage process
 
 * Part1: Grab the codes, decode 
