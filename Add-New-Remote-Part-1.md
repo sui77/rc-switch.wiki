@@ -127,9 +127,7 @@ Doing the same for Switch 1 OFF command:
 
 1111010101010101101010100101101010100110100101010101 is 4315972465486165 in decimal
 
-That is how I decoded Switch One and Off. But how did I get from the sampled data to a string of 1s and 0s?
-
-Summary of Spreadsheet Approach used
+That is how I decoded Switch One and Off. But how did I get from the sampled data to a string of 1s and 0s? This is a Summary of Spreadsheet Approach I used:
 
 1. Paste capture serial data into Sheet
 1. Text to Column, comma delimited
