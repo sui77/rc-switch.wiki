@@ -1,4 +1,4 @@
-# Adding a new Remote, Before you start
+# Adding a new Remote...
 Before you start adding support for your device to the library there are some checks to make: Run the Example receiver programs (Receive Demo Simple and Receive Demo Advanced) that come with the RCSwitch library examples. If you get no output it is worth checking a few common concerns.
 
 ## Before you Start, Checklist
