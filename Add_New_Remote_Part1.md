@@ -1,0 +1,13 @@
+# Adding a new Remote
+If you have run the Example receiver programs that come with the RCSwitch library and get no output it is worth checking a few common concerns.
+
+## Common Concerns when you start off with RF remote and RCSwitch
+1. I've had a cheap wireless doorbell that was not recognised by the sample receiver programs. I was using a cheap receiver without a crystal. I ran the first reception test with a crystal-based receiver the WL101-341/331 and the sample receiver would now detect the transmission!
+2. Upgrade antenna on the receiver and transmitter boards. You can purchase the antenna. You must get the ones for 433mHz or 315mHz they are different! You can make one in a few minutes using a bit of wire! See this article http://forum.elektor.com/download/file.php?id=2428034&sid=e5435be69d352a5ba6e669d3b676cd25 or this post http://www.instructables.com/id/433-MHz-Coil-loaded-antenna/
+3. Check the Power you are supplying to the receiver board and the transmitter some are 3.3V others 5V so check this!
+4. I tend to use the really cheap units for my project - I buy 10 transmitter/receiver pairs for $2.50 on AliExpress / eBay. I and I have some of the more expensive 3.3v boards and some crystal based boards like the WL101-341/331. 
+5. As with all electronic / computer work check that the receiver/transmitter boards are working. It's not unknown to get a duff board or damage a good one by wiring it wrong! So buying a batch of the cheap ones makes sense!
+6. Try ALL the RF remote you have in your house, even ones that you do not want to automate. This will let you validate you have working hardware and software, even if its just a simple receiver.
+
+
+
