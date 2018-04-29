@@ -72,11 +72,11 @@ Reset your Arduino to scan again...
 The generated graphs from the data above are shown here. I've used the horizonal scroll bars to align the start of the data portion of the signal.
 ![image](https://user-images.githubusercontent.com/24481030/39099779-b5575866-4677-11e8-96a6-7fa13818e9aa.png)
 
-In this image, I have the plot of the ON and OFF command for button 1 on my remote. Notice how they are the same for the first part there the only variation is at the end. This is because the format is
+In the graph below I have the plot of the ON and OFF command for device 1 on my remote. Notice how they are the **same **for the first part where the only variation is at the end, highlighed in yellow. This is because the format is
 
-<Synch bit> <Manufacturer Code> <Button Code> <Action Code> 
+`<Synch bit> <Manufacturer Code> <Button Code> <Action Code> `
 
-As the <Synch bit> <Manufacturer Code> <Button Code> are the same for button 1 the only part that is different is the action: ON Vs OFF
+As `<Synch bit> <Manufacturer Code> <Button Code>` are the same for button 1 the only part that is different is the action: ON Vs OFF
 
 As you can see these numbers from the scanning program provide an insight into the coding in place in the signal. In the next step, we will formalise this understanding.
 
