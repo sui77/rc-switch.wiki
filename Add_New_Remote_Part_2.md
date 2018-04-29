@@ -112,6 +112,14 @@ void loop() {
 }
 ```
 
+Of course, you will need to test your changes with existing code you have - You change should not break existing code!
+In my case, my change broke the demo program!
+
+# If your changes don't work
+The following procedure might help:
+
+* Run your code to produce your "synthetic" codes and record them with SimpleRcScanner.
+* Compare the recordings of the "native" signal with those of the "synthetic" one.
 
 
 
