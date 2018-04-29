@@ -25,3 +25,5 @@ OpenPyro system takes transient place between massive professional systems for p
 * [Ninjablocks/433Utils](https://github.com/ninjablocks/433Utils)
 
 * [xkonni/raspberry-remote](https://github.com/xkonni/raspberry-remote): Offers a binary for easy command line access and features a webinterface for easy access on mobile or desktop devices.
+
+* [frownbreaker/WebRFGateway](https://github.com/frownbreaker/WebRFGateway): ESP8266 RF web gateway for Kodi, Node-Red (Big Timer and Alexa integration) or mobile or desktop devices, IR blaster support included, mDNA, WiFi Manager (no hardcoded credentials) multiple gateways can be used for whole house automation.
