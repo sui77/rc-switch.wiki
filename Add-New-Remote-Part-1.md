@@ -1,7 +1,7 @@
 # Adding a new Remote...
 Before you start adding support for your device to the library there are some checks to make: Run the Example receiver programs (Receive Demo Simple and Receive Demo Advanced) that come with the RCSwitch library examples. If you get no output it is worth checking a few common concerns.
 
-## Checklist (Before you Start),
+## Checklist (Before you Start)
 1. I've had a wireless doorbell not recognised by the sample receiver program. The 433mHz receiver I had did not have a timer crystal. I reran the "receive demo simple" example with a crystal-based receiver the WL101-341/331 and the sample receiver would now detect the transmission correctly. The problem was that the timer on my receiver was not precise enough to receive & decode the signal.
 2. Upgrade antenna on the receiver and transmitter boards. You can purchase the antenna. You must get the ones for 433mHz or 315mHz they are different! You can make one in a few minutes using a bit of wire! See this [PDF](http://forum.elektor.com/download/file.php?id=2428034&sid=e5435be69d352a5ba6e669d3b676cd25) or this [Post] (http://www.instructables.com/id/433-MHz-Coil-loaded-antenna/)Many boards come without an antenna and their range can be very limited just a few cms or less. If you have problems receiving a signal using an antenna. For transmission, an antenna can extend the range from within a single room to entire floors of a house the difference is significant
 3. Check the Power you are supplying to the receiver board and the transmitter some are 3.3V others 5V so check this! The current requirements for receiver and transmitter are very low so that is not likely to be a problem.
