@@ -82,5 +82,34 @@ As you can see these numbers from the scanning program provide an insight into t
 
 ![image](https://user-images.githubusercontent.com/24481030/39101059-2f1628a8-468c-11e8-89c2-8bbf9808c261.png)
 
-11.
+11. For my signal, the encoding is ASK, in particular, OOK, with RZ line coding. So I need one up+down for each bit. From the RAW DATA, spreadsheet copy a single sample and paste it into a new spreadsheet.
+12. In the new spreadsheet convert the comma-separated list of numbers into a range of cells. (E.g. in Excel Data convert Text to Colum, Delimited, Comma Separated).
+13. Copy the range of cells and then paste them into a new column transposed (E.g. in Excel Past Special, transpose)
+14. Finally, sort the numbers from the sample. You will see a few big numbers much larger than the others. In my samples, these values were all just over >16000. 
+15. Working down the sorted numbers you will see larger groups of numbers of roughly the same size. In my case they are all whole number multiples in the data were 1,2 and 28. E.g. the large numbers just over 16,000 were 28 times the size of the smallest number. So what do these 3 type of number mean? We are looking for three types of data
+* 1. "Synch" Signal
+* 2. "1" Signal
+* 3. "0" Signal
+
+Each represented by whole number multiple of the pulse length of 605 µs. 
+16. So we have identified the encoding 
+
+* 1. "Synch" represented as 1 high of 605µs and a Low of 28* 605µs = 16,940µs. In the graphs above, most of the "Synch" signal is "silence" (no RF transmission) seen as long gaps on the trace this is the LOW part of the synch bit. The high part of the Synch bit is the last high **before **the long silence. This is why you **must **discard the last bit of data before the long silence. That single high followed by 28 lows is what bounds each "cluster" of numbers. _If you are wondering this silence plays an important role. It is used by the receiver to detect any noise: Transmissions during this quiet phase must be from another device will interrupt the sync signal. The receiver will wait for the retransmission.  It is used to synchronise between data transmissions. I looked for the first long silence, or more correctly the second part of the synch bit and did not consider data in the sample before this as it was the tail end of the previous transmission plus the first part of the synch data._
+2. "1" represented by a Low to High of 605 µs to Low =  1 * 605µs transmission
+3. "0" represented by a Low to High of 605 µs to Low = 2* 605µs = 1210µs transmission
+
+![image](https://user-images.githubusercontent.com/24481030/39215441-b8e75898-480f-11e8-880d-fdc56e3a8d96.png)
+
+From this analysis of the sampled date my remote's protocol should look like this: 
+`{ 605, { 1, 28 }, { 1, 2 }, { 1, 1 }, false }`
+
+Where 
+
+1. 605 represents the pulse length in microseconds (µs)
+2. { 1, 28 } represents the high and low multiple of the pulses that represent a synch bit
+3. { 1, 2  } the high and low multiple of the pulses that represent a zero 
+4. { 1, 1  } the high and low multiple of the pulses that represent a one
+
+That's the Analysis complete we now have enough to update the library to support this remote.
+
 
