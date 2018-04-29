@@ -1,5 +1,5 @@
 # Adding a new Remote
-If you have run the Example receiver programs that come with the RCSwitch library and get no output it is worth checking a few common concerns.
+Before you start adding support for your device to the library there are some checks to make: Run the Example receiver programs (Receive Demo Simple and Receive Demo Advanced) that come with the RCSwitch library examples. If you get no output it is worth checking a few common concerns.
 
 ## Common Concerns when you start off with RF remote and RCSwitch
 1. I've had a cheap wireless doorbell that was not recognised by the sample receiver programs. I was using a cheap receiver without a crystal. I ran the first reception test with a crystal-based receiver the WL101-341/331 and the sample receiver would now detect the transmission!
@@ -11,7 +11,10 @@ If you have run the Example receiver programs that come with the RCSwitch librar
 7. Open up the remote for your device and look for parts labelled 433mHz (stickers, chips, PCBs) or 315mHz. Most units are 433mHz and can be decoded using the standard library. If you have 315mHz unit just change the hardware the software is the same.
 
 ## Grabbing Codes for your Unsupported Remote
-If you have a remote that is not recognised by RCSwitch and you have checked through each of the concerns above, it may be your remote uses a protocol that is not supported by RCSwitch. This section will explain how to grab the code, decode it and part 2 covers updating the library and checking it work with your new remote!
+If you have a remote that is not recognised by RCSwitch and you have checked through each of the concerns above, it may be your remote uses a protocol that is not supported by RCSwitch. This section will explain how to add support for your device to the library its a 2 stage process
+
+Part1: Grab the codes, decode 
+Part2: Updating the library to add your new protocol & check it works correctly with your new remote
 
 
 
