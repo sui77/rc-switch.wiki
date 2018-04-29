@@ -27,7 +27,6 @@ If you have a remote that is not recognised by RCSwitch and you have checked thr
 7. After this, you will have 3 samples from the Serial Output for each button on your remote. 
 8. In a spreadsheet Enter the Button name and past the serial samples. Label this sheet as RAW DATA.
 9. Goto http://test.sui.li/oszi/ and past in the 3 samples you have for the first button. You can copy the data from your "RAW DATA" Spreadsheet. As you do this 3 graphs will appear on the web page.
-![image](https://user-images.githubusercontent.com/24481030/39101059-2f1628a8-468c-11e8-89c2-8bbf9808c261.png)
 10. I had one scan where the waveform that the web page generated using the numbers looked odd, I discarded the data and rescanned this scan looked like the previous scans, perhaps it was some interference. If this happens to you remove the suspect data set from your "Raw Data" spreadsheet and replace it with a new sample. My samples looked like this...
 
 **Serial Capture #1**
@@ -72,6 +71,8 @@ Reset your Arduino to scan again...
 ```
 
 ![image](https://user-images.githubusercontent.com/24481030/39099779-b5575866-4677-11e8-96a6-7fa13818e9aa.png)
+
+![image](https://user-images.githubusercontent.com/24481030/39101059-2f1628a8-468c-11e8-89c2-8bbf9808c261.png)
 
 
 
