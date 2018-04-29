@@ -139,5 +139,6 @@ That is how I decoded Switch One and Off. But how did I get from the sampled dat
 1. Paste Values, Transpose, Skip blanks
 1. Copy resulting row of 1's and 0's into Notepad++
 1. Strip tabs to get the binary number
+1. Use an on-line binary to decimal convertor to ger decimal values as needed
 
 
