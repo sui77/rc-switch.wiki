@@ -11,5 +11,5 @@
 
 **Background information**
   * [Line Coding](KnowHow_LineCoding)
-  * [Add New Remote Part1](Add_New_Remote_Part1)
-  * [Add New Remote Part2](Add_New_Remote_Part1)
+  * [Add New Remote Part 1](Add_New_Remote_Part_1)
+  * [Add New Remote Part 2](Add_New_Remote_Part_2)
