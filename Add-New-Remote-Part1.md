@@ -13,8 +13,8 @@ Before you start adding support for your device to the library there are some ch
 ## Grabbing Codes for your Unsupported Remote
 If you have a remote that is not recognised by RCSwitch and you have checked through each of the concerns above, it may be your remote uses a protocol that is not supported by RCSwitch. This section will explain how to add support for your device to the library its a 2 stage process
 
-Part1: Grab the codes, decode 
-Part2: Updating the library to add your new protocol & check it works correctly with your new remote
+* Part1: Grab the codes, decode 
+* Part2: Updating the library to add your new protocol & check it works correctly with your new remote
 
 
 
