@@ -27,7 +27,7 @@ If you have a remote that is not recognised by RCSwitch and you have checked thr
 7. After this, you will have 3 samples from the Serial Output for each button on your remote. 
 8. In a spreadsheet Enter the Button name and past the serial samples. Label this sheet as RAW DATA.
 9. Goto http://test.sui.li/oszi/ and past in the 3 samples you have for the first button. You can copy the data from your "RAW DATA" Spreadsheet. As you do this 3 graphs will appear on the web page.
-10. I had one scan where the waveform that the web page generated using the numbers looked odd, I discarded the data and rescanned this scan looked like the previous scans, perhaps it was some interference. If this happens to you remove the suspect data set from your "Raw Data" spreadsheet and replace it with a new sample. My samples looked like this...
+10. I had one scan where the waveform that the web page generated using the numbers looked odd, I discarded the data and rescanned this scan looked like the previous scans, perhaps it was some interference. If this happens to you remove the suspect dataset from your "Raw Data" spreadsheet and replace it with a new sample. My samples looked like this...
 
 **Serial Capture #1**
 ```
@@ -69,10 +69,18 @@ Reset your Arduino to scan again...
 1192,608,616,604,1192,608,616,604,1192,604,1216,608,608,604,620,604,1192,604,616,604,1196,604,1216,604,608,604,1216,604,612,600,1216,608,608,600,1220,604,608,604,1216,604,608,604,16740,676,544,664,548,656,564,648,568,648,1172,644,568,644,1180,636,576,636,1188,632,584,628,1188,632,584,628,1192,628,584,628,1196,624,588,624,600,620,1176,620,604,616,1184,616,604,616,1180,616,608,616,1184,612,1204,616,600,612,1208,612,600,612,612,608,1192,608,612,608,1192,604,616,608,1188,608,620,604,1188,608,1216,604,608,604,620,604,1192,604,616,604,1192,608,1216,604,608,604,1216,604,612,600,1220,600,612,600,1216,604,612,600,1224,600,608,604,16736,680,532,676,540,664,556,652,564,648,1176,644,572,640,1180,636,576,636,1188,632,580,632,1188,632,584,628,1192,628,584,624,1196,624,592,620,604,620,1176,620,604,616,1180,620,608,612,1184,612,612,612,1180,616,1208,612,604,608,1212,608,604,608,616,608,1188,612,612,608,1188,608,620,604,1188,608,616,604,1192,608,1212,608,608,604,616,604,1196,604,620,600,1196,604,1216,604,612,600,1216,604,608,604,1220,600,612,600,1220,600,612,604,1216,604,608,604,16736,684,532,672,548,656,560,652,564,648,1172,648,568,640,1180,640,576,636,1184,636,580,632,1188,632,580,632,1192,628,588,620,1196,624,592,620,604,620,1176,620,604,620,1176,620,608,612,1184,616,604,616,1184,612,1212,608,604,608,1208,616,600,612,612,608,1188,612,612,608,1188,608,616,608,1192,604,616,608,1192,604,1216,604,608,604,620,604,1192,604,620,604,1196,600,1220,600,612,600,1216,608,608,604,1216,608,604,604,1216,604,612,600,1220,600,612,604,16736,680,536,668,548,660,556,652,568,644,1176,644,572,640,1180,640,576,636,1184,632,584,632,1188,628,584,628,1196,624,588,624,1196,624,592,620,604,616,1180,620,608,612,1180,620,604,616,1184,616,608,612,1184,612,1208,612,604,608,1208,612,604,608,616,608,1188,612,612,608,1192,604,616,608,1188,608,616,608,1192,604,1212,608,608,604,616,608,1192,604,620,600,1196,604,1216,604,612,600,1216,604,608,604,1216,604,612,604,1216,604,608,604,1216,604,612,600,16740,676,536,668,548,660,560,648,568,648,1172,644,572,640,1180,640,576,636,1184,636,584,628,1188,632,584,628,1192,624,588,628,1192,624,592,620,
 Reset your Arduino to scan again...
 ```
-
+The generated graphs from the data above are shown here. I've used the horizonal scroll bars to align the start of the data portion of the signal.
 ![image](https://user-images.githubusercontent.com/24481030/39099779-b5575866-4677-11e8-96a6-7fa13818e9aa.png)
+
+In this image, I have the plot of the ON and OFF command for button 1 on my remote. Notice how they are the same for the first part there the only variation is at the end. This is because the format is
+
+<Synch bit> <Manufacturer Code> <Button Code> <Action Code> 
+
+As the <Synch bit> <Manufacturer Code> <Button Code> are the same for button 1 the only part that is different is the action: ON Vs OFF
+
+As you can see these numbers from the scanning program provide an insight into the coding in place in the signal. In the next step, we will formalise this understanding.
 
 ![image](https://user-images.githubusercontent.com/24481030/39101059-2f1628a8-468c-11e8-89c2-8bbf9808c261.png)
 
-
+11.
 
