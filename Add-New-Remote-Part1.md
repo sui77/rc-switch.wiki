@@ -3,7 +3,7 @@ Before you start adding support for your device to the library there are some ch
 
 ## Before you Start, Checklist
 1. I've had a wireless doorbell not recognised by the sample receiver program. The 433mHz receiver I had did not have a timer crystal. I reran the "receive demo simple" example with a crystal-based receiver the WL101-341/331 and the sample receiver would now detect the transmission correctly. The problem was that the timer on my receiver was not precise enough to receive & decode the signal.
-2. Upgrade antenna on the receiver and transmitter boards. You can purchase the antenna. You must get the ones for 433mHz or 315mHz they are different! You can make one in a few minutes using a bit of wire! See this article http://forum.elektor.com/download/file.php?id=2428034&sid=e5435be69d352a5ba6e669d3b676cd25 or this post http://www.instructables.com/id/433-MHz-Coil-loaded-antenna/ Many boards come without an antenna and their range can be very limited just a few cms or less. If you have problems receiving a signal using an antenna. For transmission, an antenna can extend the range from within a single room to entire floors of a house the difference is significant
+2. Upgrade antenna on the receiver and transmitter boards. You can purchase the antenna. You must get the ones for 433mHz or 315mHz they are different! You can make one in a few minutes using a bit of wire! See this [PDF](http://forum.elektor.com/download/file.php?id=2428034&sid=e5435be69d352a5ba6e669d3b676cd25) or this [Post](http://www.instructables.com/id/433-MHz-Coil-loaded-antenna/)Many boards come without an antenna and their range can be very limited just a few cms or less. If you have problems receiving a signal using an antenna. For transmission, an antenna can extend the range from within a single room to entire floors of a house the difference is significant
 3. Check the Power you are supplying to the receiver board and the transmitter some are 3.3V others 5V so check this! The current requirements for receiver and transmitter are very low so that is not likely to be a problem.
 4. I tend to use the really cheap units for my project - I buy 10 transmitter/receiver pairs for $2.50 on AliExpress / eBay. I have some of the more expensive 3.3v boards and some crystal based boards like the WL101-341/331 useful for edge cases.
 5. As with all electronic / computer work check that the receiver/transmitter boards are working. It's not unknown to get a duff board or damage a good one by wiring it wrong! So buying a batch of the cheap ones makes sense!
@@ -88,16 +88,16 @@ As you can see these numbers from the scanning program provide an insight into t
 14. Finally, sort the numbers from the sample. You will see a few big numbers much larger than the others. In my samples, these values were all just over >16000. 
 15. Working down the sorted numbers you will see larger groups of numbers of roughly the same size. In my case they are all whole number multiples in the data were 1,2 and 28. E.g. the large numbers just over 16,000 were 28 times the size of the smallest number. So what do these 3 type of number mean? We are looking for three types of data
 
-*"Synch" Signal
-*"1" Signal
-*"0" Signal
+* "Synch" Signal
+* "1" Signal
+* "0" Signal
 
 Each represented by whole number multiple of the pulse length of 605 µs. 
 16. So we have identified the encoding 
 
-   1. "Synch" represented as 1 high of 605µs and a Low of 28* 605µs = 16,940µs. In the graphs above, most of the "Synch" signal is "silence" (no RF transmission) seen as long gaps on the trace this is the LOW part of the synch bit. The high part of the Synch bit is the last high before the long silence. This is why you must discard the last bit of data before the long silence. That single high followed by 28 lows is what bounds each "cluster" of numbers. _If you are wondering this silence plays an important role. It is used by the receiver to detect any noise: Transmissions during this quiet phase must be from another device will interrupt the sync signal. The receiver will wait for the retransmission.  It is used to synchronise between data transmissions. I looked for the first long silence, or more correctly the second part of the synch bit and did not consider data in the sample before this as it was the tail end of the previous transmission plus the first part of the synch data._
-   2. "1" represented by a Low to High of 605 µs to Low =  1 * 605µs transmission
-   3. "0" represented by a Low to High of 605 µs to Low = 2* 605µs = 1210µs transmission
+"Synch" represented as 1 high of 605µs and a Low of 28* 605µs = 16,940µs. In the graphs above, most of the "Synch" signal is "silence" (no RF transmission) seen as long gaps on the trace this is the LOW part of the synch bit. The high part of the Synch bit is the last high before the long silence. This is why you must discard the last bit of data before the long silence. That single high followed by 28 lows is what bounds each "cluster" of numbers. _If you are wondering this silence plays an important role. It is used by the receiver to detect any noise: Transmissions during this quiet phase must be from another device will interrupt the sync signal. The receiver will wait for the retransmission.  It is used to synchronise between data transmissions. I looked for the first long silence, or more correctly the second part of the synch bit and did not consider data in the sample before this as it was the tail end of the previous transmission plus the first part of the synch data._
+"1" represented by a Low to High of 605 µs to Low =  1 * 605µs transmission
+"0" represented by a Low to High of 605 µs to Low = 2* 605µs = 1210µs transmission
 
 ![image](https://user-images.githubusercontent.com/24481030/39215441-b8e75898-480f-11e8-880d-fdc56e3a8d96.png)
 
