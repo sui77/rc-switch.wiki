@@ -88,7 +88,7 @@ As you can see these numbers from the scanning program provide an insight into t
 
 ![image](https://user-images.githubusercontent.com/24481030/39101059-2f1628a8-468c-11e8-89c2-8bbf9808c261.png)
 
-11. For my signal, the encoding is ASK, in particular, OOK, with RZ line coding. So I need one up+down for each bit. From the RAW DATA, spreadsheet copy a single sample and paste it into a new spreadsheet.
+11. For my signal (And the signals rcswith can deal with), the encoding is ASK, in particular [OOK](https://en.wikipedia.org/wiki/On-off_keying), with [RZ](https://en.wikipedia.org/wiki/Return-to-zero) line coding. So I need one up+down for each bit. From the RAW DATA, spreadsheet copy a single sample and paste it into a new spreadsheet.
 12. In the new spreadsheet convert the comma-separated list of numbers into a range of cells. (E.g. in Excel Data convert Text to Colum, Delimited, Comma Separated).
 13. Copy the range of cells and then paste them into a new column transposed (E.g. in Excel Past Special, transpose)
 14. Finally, sort the numbers from the sample. You will see a few big numbers much larger than the others. In my samples, these values were all just over >16000. 
