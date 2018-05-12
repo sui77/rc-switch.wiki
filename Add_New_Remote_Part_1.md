@@ -102,7 +102,7 @@ Each represented by a pair of whole numbers, as the duration of their two levels
 16. So we have identified the encoding 
 
 "Synch" represented as 1 high of 605µs and a Low of 28* 605µs = 16940µs. In the graphs above, most of the "Synch" signal is "silence" (no RF transmission) seen as long gaps on the trace this is the LOW part of the synch bit. The high part of the Synch bit is the last high before the long silence. This is why you must discard the last "high" in the train before the long silence when you manually "decode" each of the signal that it sent when pressing each button of your remote. That single high followed by 28 lows is what bounds each "cluster" (or train) of numbers. _If you are wondering this silence plays an important role. It is used by the receiver to detect any noise: Transmissions during this quiet phase must be from another device and will interrupt the sync signal. The receiver will wait for the retransmission.  It is used to synchronise between data transmissions. I looked for the first long silence, or more correctly the second part of the synch bit and did not consider data in the sample before this as it was the tail end of the previous transmission plus the first part of the synch data._
-_**WARNING: Modern remotes use more complex inter-data sync signals. Rcswitch can not deal with those kind of signals (e.g. 2 syncs bits, that may be equal or different, or a gap, followed by a train of short up-downs, followed by a second gap). Your only chance is to use a modified rcswitch version that allows re-playing fixed sequences.**_
+_**WARNING: Modern remotes use more complex inter-data sync signals. Rcswitch can not deal with those kind of signals (e.g. 2 syncs bits, that may be equal or different, or a gap, followed by a train of short up-downs, followed by a second gap). If that is your case, your only chance is to use a modified rcswitch version that allows re-playing fixed sequences.**_
 "1" represented by a Low to High of 605 µs to Low =  1 * 605µs transmission
 "0" represented by a Low to High of 605 µs to Low = 2* 605µs = 1210µs transmission
 
@@ -118,7 +118,9 @@ Where
 3. { 1, 2  } the high and low multiple of the pulses that represent a zero 
 4. { 1, 1  } the high and low multiple of the pulses that represent a one
 
-That's the Analysis complete we now have enough to update the library to support this remote. If you want to understand more you can do the further analysis: I pasted the 4 data sample for the Switch 1 ON into a new spreadsheet and decoded the signal being transmitted by the original remote in binary:
+That's the Analysis complete we now have enough to update the library to support this remote.
+The library (receive demos) will the tell us what are the codes that each button sends.
+But you can also get those codes manually: I pasted the 4 data sample for the Switch 1 ON into a new spreadsheet and decoded the signal being transmitted by the original remote in binary:
 
 1111010101010101101010100101101010100110100101100110 
 1111010101010101101010100101101010100110100101100110 
@@ -133,6 +135,8 @@ Doing the same for Switch 1 OFF command:
 1111010101010101101010100101101010100110100101100110 (Look's like I pressed ON!)
 
 1111010101010101101010100101101010100110100101010101 is 4315972465486165 in decimal
+
+(Note that these codes are far longer that most common codes, which are 24 bits. These long codes do not work with the library out-of-the-box and we need some more tweaking of the library in order for them to work, see later)
 
 That is how I decoded Switch One and Off. But how did I get from the sampled data to a string of 1s and 0s? This is a Summary of Spreadsheet Approach I used:
 
