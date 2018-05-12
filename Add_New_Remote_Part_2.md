@@ -27,7 +27,7 @@ The only changes are rc-switch/RCSwitch.h, and rc-switch/RCSwitch.cpp
 
 # Testing Reception
 
-**_NOTE_: THE LAST PART OF THESE PAGE NEEDS REVIEWING DUE TO SUB-OPTIMAL PROPOSED CODE MODIFICATIONS (like using division instead of bitshifting ">>") **
+**_NOTE: THE LAST PART OF THIS PAGE NEEDS REVIEWING DUE TO SUB-OPTIMAL PROPOSED CODE MODIFICATIONS (like using division instead of bitshifting ">>")_**
 
 ### ReceiveDemo_Advanced
 (No Output) When I run the example ReceiveDemo_Advanced it receives protocol1 but not my new protocol 7 (no output) 
