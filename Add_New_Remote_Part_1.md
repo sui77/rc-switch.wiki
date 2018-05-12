@@ -15,23 +15,23 @@ Before you start adding support for your device to the library there are some ch
 _A word about the cheap transmitter-receivers: They work really well and are very reliable. For most modern remote control RF sockets and lights they work fine. I have 30+ plugs and many lights in my house brands include Status, Funry, Sonoff slampher, ProElec. They all work perfectly with the cheap transmitters and receivers. I only have one device that needed the crystal based timer - a doorbell. I suspect the higher tolerance might be to prevent false positives on the doorbell._
 
 ## Overview of Approach
-If you have a remote that is not recognised by RCSwitch and you have checked through each of the concerns above, it may be your remote uses a protocol that is not supported by RCSwitch. This section will explain how to add support for your device to the library its a 2 stage process
+If you have a remote that is not recognised by RCSwitch and you have checked through each of the concerns above, it may be your remote uses a protocol that is not supported by RCSwitch. This section will explain how to add support for your device to the library. Its a 2 stage process
 
 * Part1: Grab the codes, decode 
-* Part2: Updating the library to add your new protocol & check it works correctly with your new remote
+* Part2: Updating the library to add your new protocol & check if it works correctly with your new remote
 
 # Adding a new Remote
 
 1. Capture your codes with this: https://github.com/sui77/SimpleRcScanner
-2. The program counts down grabs a sample, output the sample over serial, then resamples.
+2. The program grabs a sample during count down and output the sample over serial, then you can repeat the process.
 3. Watch the countdown on the serial output.
-4. When it gets to 2 press and HOLD the button you are sampling.
+4. When it gets to 2 press and HOLD the button you are sampling (or keep it pressed the whole time).
 5. Keep the button depressed until the sample timings appear on the serial output.
 6. Repeat this process a few times, at least 3 times for each button.
 7. After this, you will have 3 samples from the Serial Output for each button on your remote. 
-8. In a spreadsheet Enter the Button name and past the serial samples. Label this sheet as RAW DATA.
-9. Goto http://test.sui.li/oszi/ and past in the 3 samples you have for the first button. You can copy the data from your "RAW DATA" Spreadsheet. As you do this 3 graphs will appear on the web page.
-10. I had one scan where the waveform that the web page generated using the numbers looked odd, I discarded the data and rescanned this scan looked like the previous scans, perhaps it was some interference. If this happens to you remove the suspect dataset from your "Raw Data" spreadsheet and replace it with a new sample. My samples looked like this...
+8. In a spreadsheet Enter the Button name and paste the serial samples. Label this sheet as RAW DATA.
+9. Goto http://test.sui.li/oszi/ and paste in the 3 samples you have for the first button. You can copy the data from your "RAW DATA" Spreadsheet. As you do this 3 graphs will appear on the web page.
+10. I had one scan where the waveform that the web page generated using the numbers looked odd, I discarded the data and rescanned... this new scan looked like the previous (good) scans, perhaps it was some interference. If this happens to you remove the suspect dataset from your "Raw Data" spreadsheet and replace it with a new sample. My samples looked like this...
 
 **Serial Capture #1**
 ```
