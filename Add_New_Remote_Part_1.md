@@ -144,8 +144,8 @@ That is how I decoded Switch 1 On and Off. But how did I get from the sampled da
 1. Text to Column, comma delimited
 1. Copy paste generated row of timing data (Transposed to column) -Column D in the example below
 1. Mask out items before first and last >16000 values
-1. Label Timings as high and low in alternating rows (Column E) in the example below
-1. Used threshold logic which evaluates to "0","1" or "" and only rendered 1 or 1 on the Low transition (you can see above that in my case only the low length differs between "0" and "1") as this is a return to zero (RZ) encoding =IF(AND(E51="L",D51>1000),"0",IF(AND(E51="L",D51<700),"1",""))
+1. Label Timings as high and low in alternating rows (Column E) in the example below (as this is a return to zero (RZ) encoding)
+1. Used threshold logic which evaluates to "0","1" or "" and only rendered 1 or 1 on the Low transition (you can see above that in my case only the low length differs between "0" and "1") =IF(AND(E51="L",D51>1000),"0",IF(AND(E51="L",D51<700),"1",""))
 1. Copy the generated bits including spaces
 1. Paste Values, Transpose, Skip blanks
 1. Copy resulting row of 1's and 0's into Notepad++
