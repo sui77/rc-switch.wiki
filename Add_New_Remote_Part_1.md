@@ -76,6 +76,8 @@ Reset your Arduino to scan again...
 The generated graphs from the data above are shown here. I've used the horizonal scroll bars to align the start of the data portion of the signal.
 ![image](https://user-images.githubusercontent.com/24481030/39099779-b5575866-4677-11e8-96a6-7fa13818e9aa.png)
 
+These plots do not show it, but ideally you should inspect also including the beginning of the next signal repeat. The gap, and characteristics of the pulses around the gap are also important!
+
 In the graph below I have the plot of the ON and OFF command for device 1 on my remote. Notice how they are the **same **for the first part where the only variation is at the end, highlighed in yellow. This is because the format is
 
 `<Synch bit> <Manufacturer Code> <Button Code> <Action Code> `
