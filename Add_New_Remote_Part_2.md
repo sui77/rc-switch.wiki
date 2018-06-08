@@ -25,6 +25,21 @@
 I uploaded my changes to my copy of the RCSwitch that I'm testing https://github.com/frownbreaker/rc-switch
 The only changes are rc-switch/RCSwitch.h, and rc-switch/RCSwitch.cpp 
 
+# Testing
+
+The first test is to be able to **_control_** your sockets from rcswitch by _sending_ your codes. Leave reception for subsequent tests after your are sure that you are able to send. _Sending_ "should be" a simpler process than _receiving_.
+Use `SendDemo` with YOUR protocol and YOUR codes previously decoded by hand.
+If your sockets do not react, inspect where sending does fail by following the procedure in:
+https://github.com/sui77/rc-switch/wiki/Add_New_Remote_Part_2#if-your-changes-dont-work
+
+Once you have a protocol that works for sending it is possible to try to solve receiving if it does not work directly.
+
+# If your changes don't work
+The following procedure might help:
+
+* Run your code to produce your "synthetic" codes and record them with SimpleRcScanner.
+* Compare the recordings of the "native" signal with those of the "synthetic" one.
+
 # Testing Reception
 
 **_NOTE: THE LAST PART OF THIS PAGE NEEDS REVIEWING DUE TO SUB-OPTIMAL PROPOSED CODE MODIFICATIONS (like using division instead of bitshifting ">>")_**
@@ -117,13 +132,3 @@ void loop() {
 
 Of course, you will need to test your changes with existing code you have - You change should not break existing code!
 In my case, my change broke the demo program!
-
-# If your changes don't work
-The following procedure might help:
-
-* Run your code to produce your "synthetic" codes and record them with SimpleRcScanner.
-* Compare the recordings of the "native" signal with those of the "synthetic" one.
-
-
-
-
