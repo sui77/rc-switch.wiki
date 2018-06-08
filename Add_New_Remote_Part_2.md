@@ -22,7 +22,7 @@
 1. rc-switch/RCSwitch.cpp `unsigned long long RCSwitch::nReceivedValue = 0;`✓ 
 1. When I ran the code I notice that the send code would not compile as in my modified version of the library the signature of the functions had changed and the long long was not supported by Serial.print so I changed my version of the program
 
-I uploaded my changes to my copy of the RCSwitch that I'm testing https://github.com/frownbreaker/rc-switch
+@frownbreaker uploaded changes of RCSwitch to work with longer bit-codes at https://github.com/frownbreaker/rc-switch
 The only changes are rc-switch/RCSwitch.h, and rc-switch/RCSwitch.cpp 
 
 # Testing
