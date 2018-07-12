@@ -42,7 +42,7 @@ You will need to modify the library to add this protocol:
 ```c++
 { 385, { 1, 17 }, { 1, 2 }, { 2, 1 }, false }
 ```
-... and include modifications to deal with 33 data bits if you plan to use other functions apart from send(char*).
+... and include modifications to deal with 33 data bits if you plan to use other functions apart from send(char*). That function works by chance without further modifications, because the first data bit is 0.
 
 Since the first sync bit can be treated as a data bit, and it is included in the codes. The last sync bit is automatically sent by the library. For example, to switch A on and off:
 ```c++
