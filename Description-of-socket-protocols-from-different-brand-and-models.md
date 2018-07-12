@@ -33,3 +33,9 @@ To turn the switches off, the third to last bit is 1 instead of 0.
 For example, to turn D on or off:
 * On:  0111011011011000000001111001011000
 * Off: 0111011011011000000001101001011100
+
+The protocol appears to be:
+
+```c++
+{ 385, { 1, 17 }, { 1, 2 }, { 2, 1 }, false }
+```
