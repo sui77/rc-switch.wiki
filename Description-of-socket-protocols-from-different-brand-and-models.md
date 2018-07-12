@@ -34,7 +34,7 @@ For example, to turn D on or off:
 * On:  0111011011011000000001111001011000
 * Off: 0111011011011000000001101001011100
 
-The protocol appears to be:
+The remote uses 32 data bits + 2 sync bits, but fortunately one of the sync bits is formatted like a data bit so you can send 33 data bits + 1 sync bit. You will need to modify the library to add this protocol:
 
 ```c++
 { 385, { 1, 17 }, { 1, 2 }, { 2, 1 }, false }
