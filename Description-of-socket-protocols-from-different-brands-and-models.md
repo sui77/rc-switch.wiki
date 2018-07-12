@@ -18,6 +18,8 @@ Sold at Bunnings in Australia and New Zealand as a three-pack (RC213) or one-pac
 * One pack at Bunnings [New Zealand](https://www.bunnings.co.nz/arlec-white-remote-controlled-power-outlet_p00327675) or [Australia](https://www.bunnings.com.au/arlec-remote-controlled-power-outlet_p4331763).
 * Arlec appears to be a Bunnings brand, but the brand [has a website](https://www.arlec.com.au/).
 
+The chip in the remote doesn't have any markings at all.
+
 There don't appear to be any individual serial numbers on the sockets. It appears that the remote conrol is pre-programmed with 4 different fixed codes, and the individual sockets can be paired with any of those codes by pressing the button on the remote when the socket is powered on.
 
 My particular remote control has the following 4 codes to turn the switches on, in addition to one that turns all switches on:
