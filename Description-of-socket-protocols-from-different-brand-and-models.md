@@ -8,6 +8,7 @@ Please add information on your device to this page with the following details:
 * (if you are skilled) photographs of the inner parts... and describe the sender and receiver chipsets. (same thought about the web).
 * If the sockets have it: a label with a number/identifier of socket set within the model.
 * Codes of every button.
+
 These two last items would help to figure out what each bit means (when other owners share also their data).
 
 # Arlec RC210 AU/NZ 240V socket remote controlled power outlets
