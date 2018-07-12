@@ -41,3 +41,11 @@ The remote uses 32 data bits + 2 sync bits, but fortunately one of the sync bits
 ```c++
 { 385, { 1, 17 }, { 1, 2 }, { 2, 1 }, false }
 ```
+
+Since the last sync bit can be treated as a sync bit, omit it from the switch's address. For example, to switch A on and off:
+```c++
+mySwitch.send("011101101101100000001111100111100"); 
+delay(1000); 
+mySwitch.send("011101101101100000001110100111110"); 
+delay(1000);
+```
