@@ -22,27 +22,29 @@ The chip in the remote doesn't have any markings at all.
 
 There don't appear to be any individual serial numbers on the sockets. It appears that the remote conrol is pre-programmed with 4 different fixed codes, and the individual sockets can be paired with any of those codes by pressing the button on the remote when the socket is powered on.
 
-My particular remote control has the following 4 codes to turn the switches on, in addition to one that turns all switches on:
+The remote uses 32 data bits + 2 sync bits, but fortunately one of the sync bits is formatted like a data bit so you can send 33 data bits + 1 sync bit.
+My particular remote control has the following 4 codes (the 32 data bits + the 1st sync bit are shown) to turn the switches on, in addition to one that turns all switches on:
 
-* A:   0111011011011000000011111001111000
-* B:   0111011011011000000011011001110000
-* C:   0111011011011000000010111001101000
-* D:   0111011011011000000001111001011000
-* All: 0111011011011000000001001001010100
+* A:   011101101101100000001111100111100
+* B:   011101101101100000001101100111000
+* C:   011101101101100000001011100110100
+* D:   011101101101100000000111100101100
+* All: 011101101101100000000100100101010
 
-To turn the switches off, the third to last bit is 1 instead of 0.
+To turn the switches off, the second to last bit is 1 instead of 0.
 
 For example, to turn D on or off:
-* On:  0111011011011000000001111001011000
-* Off: 0111011011011000000001101001011100
+* On:  011101101101100000000111100101100
+* Off: 011101101101100000000110100101110
 
-The remote uses 32 data bits + 2 sync bits, but fortunately one of the sync bits is formatted like a data bit so you can send 33 data bits + 1 sync bit. You will need to modify the library to add this protocol:
+You will need to modify the library to add this protocol:
 
 ```c++
 { 385, { 1, 17 }, { 1, 2 }, { 2, 1 }, false }
 ```
+... and include modifications to deal with 33 data bits if you plan to use other functions apart from send(char*).
 
-Since the last sync bit can be treated as a sync bit, omit it from the switch's address. For example, to switch A on and off:
+Since the first sync bit can be treated as a data bit, and it is included in the codes. The last sync bit is automatically sent by the library. For example, to switch A on and off:
 ```c++
 mySwitch.send("011101101101100000001111100111100"); 
 delay(1000); 
