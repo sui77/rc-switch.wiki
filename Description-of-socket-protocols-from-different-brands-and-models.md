@@ -41,6 +41,15 @@ For example, to turn D on or off:
                               ^       ^
 ```
 
+A pattern emerges if you break the bit stream up:
+```
+A: 01110110110110000000 111 1 1001 111 0 0
+B: 01110110110110000000 110 1 1001 110 0 0
+C: 01110110110110000000 101 1 1001 101 0 0
+D: 01110110110110000000 011 1 1001 011 0 0
+```
+The first part is identical for all. The next three bits appear to identify the switch. The following bit is on/off. The next block is always 1001. The block after that appears to be the switch identifier repeated. Then follows the inverse of the on/off switch bit, and another zero. 
+
 You will need to modify the library to add this protocol:
 
 ```c++
