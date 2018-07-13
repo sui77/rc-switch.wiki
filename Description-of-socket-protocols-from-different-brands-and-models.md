@@ -31,11 +31,15 @@ My particular remote control has the following 4 codes (the 32 data bits + the 1
 * D:   011101101101100000000111100101100
 * All: 011101101101100000000100100101010
 
-To turn the switches off, the second to last bit is 1 instead of 0.
+To turn the switches off, the 23rd (base 0) bit is set to 0 and the 31st bit is set to 1.
 
 For example, to turn D on or off:
+
+```
 * On:  011101101101100000000111100101100
 * Off: 011101101101100000000110100101110
+                              ^       ^
+```
 
 You will need to modify the library to add this protocol:
 
