@@ -20,9 +20,12 @@ If you have a remote that is not recognised by RCSwitch and you have checked thr
 * Part1: Grab the codes, decode 
 * Part2: If the number of data bits of your protocol is less or equal to 24 bits, you can use the library without modification. See below. If not, you will need to modify it (see part 2). You can also update the library to add your new protocol to the list of protocols. In any case, the last step is always to check if it works correctly with your new remote.
 
-To use you new protocol without modifying the library, include these in the setup() funtion:
-`static const RCSwitch::Protocol customprotocol = { 360, {  1, 23 }, {  1,  2 }, { 2,  1 }, false };`
-`mySwitch.setProtocol(customprotocol);`
+To use you new protocol without modifying the library, include these in the setup() function:
+
+`
+static const RCSwitch::Protocol customprotocol = { 360, {  1, 23 }, {  1,  2 }, { 2,  1 }, false };
+mySwitch.setProtocol(customprotocol);
+`
 
 # Adding a new Remote
 
