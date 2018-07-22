@@ -22,10 +22,10 @@ If you have a remote that is not recognised by RCSwitch and you have checked thr
 
 To use you new protocol without modifying the library, include these in the setup() function:
 
-`
+```
 static const RCSwitch::Protocol customprotocol = { 360, {  1, 23 }, {  1,  2 }, { 2,  1 }, false };
 mySwitch.setProtocol(customprotocol);
-`
+```
 
 # Adding a new Remote
 
