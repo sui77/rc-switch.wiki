@@ -18,7 +18,11 @@ _A word about the cheap transmitter-receivers: They work really well and are ver
 If you have a remote that is not recognised by RCSwitch and you have checked through each of the concerns above, it may be your remote uses a protocol that is not supported by RCSwitch. This section will explain how to add support for your device to the library. Its a 2 stage process
 
 * Part1: Grab the codes, decode 
-* Part2: Updating the library to add your new protocol & check if it works correctly with your new remote
+* Part2: If the number of data bits of your protocol is less or equal to 24 bits, you can use the library without modification. See below. If not, you will need to modify it (see part 2). You can also update the library to add your new protocol to the list of protocols. In any case, the last step is always to check if it works correctly with your new remote.
+
+To use you new protocol without modifying the library, include these in the setup() funtion:
+`static const RCSwitch::Protocol customprotocol = { 360, {  1, 23 }, {  1,  2 }, { 2,  1 }, false };`
+`mySwitch.setProtocol(customprotocol);`
 
 # Adding a new Remote
 
