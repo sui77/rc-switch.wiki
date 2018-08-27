@@ -22,7 +22,7 @@
   * Three plug packet from Alcampo / Auchan (15€). Addresses come hard-coded. BitLength:24, PulseLength = 184 ([code example](https://github.com/CRM-UAM/automatismos-del-local/blob/master/Enchufes-RF/enciende_apaga_enchufes/enciende_apaga_enchufes.ino))
 
 ## Sweden
-  * Three plug packet + remote, FHT-7901, from Kjell & Company. Protocol:1, PulseLength = 150
+  * Three plug packet + remote, FHT-7901, from Kjell & Company. Protocol:1, BitLength:24, PulseLength = 150. Only works with decimal to to different encoding than other DIP Switches (other than type A).
   * Three plug packet + remote, Art. 50987, from Kjell & Company. Protocol:4, BitLength:24, PulseLength = 380
 
 ## Switzerland
