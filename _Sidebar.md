@@ -1,4 +1,4 @@
-**Using the libary**
+**Using the library**
   * [Transmit](HowTo_Send)
   * [Simple outlets](HowTo_OperateLowCostOutlets)
   * [Receive](HowTo_Receive)
