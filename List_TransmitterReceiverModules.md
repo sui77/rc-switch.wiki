@@ -21,3 +21,7 @@
 
 ## UK
   * http://www.quasaruk.co.uk/acatalog/Radio_Modules.html
+
+## US
+  * [Amazon](https://www.amazon.com): search for "Arduino 433" or "RF Link kit"
+  * [ebay](https://www.ebay.com/): search for "Arduino 433" or "RF Link kit"
