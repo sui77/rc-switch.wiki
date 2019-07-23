@@ -17,3 +17,5 @@ With the enableReceive method the Arduino will listen to incoming signals on the
 (... deprecated stuff removed here ...)
 
 Please take a look at the ReceiveDemo examples which are delivered with the library.
+
+Note: receiving is disabled when compiling for ATtiny85/45/25/84/44/24.
