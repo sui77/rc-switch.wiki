@@ -5,7 +5,7 @@ There are generally five common kinds of outlet switches and two type of light c
 1. "Type A" is configured with a 10 pole DIP switch. 
 1. "Type B" is configured with two rotary (or sliding) switches with four setting possibilities each.
 1. "Type C" is made by Intertechno
-1. "Type D" like Status brand learn there RF codes each time they are powered on. 
+1. "Type D" like Status brand learn their RF codes each time they are powered on. 
 1. "Type E" like ProElec (sold bt RS in the UK) are factory set with codes but can learn new codes
 1. "Slampher" these in light sockets made by Sonoff can be controlled via 433mHz they can be programmed to re
 1. "Funry" these light switches can be controlled via 433mHz
@@ -93,7 +93,7 @@ void loop() {
 
 ## Type D: Status
 
-Status brand units learn their RF codes each time they are powered on. When power is applied to these units the first time they boot into a programming mode and wait for a 433mHz signal. When received they unit can be controlled with the codes programmed.  There is no need to program the off code the unit will derive the off code from the on code.
+Status brand units learn their RF codes each time they are powered on. When power is applied to these units the first time, they boot into a programming mode and wait for a 433mHz signal. When received they unit can be controlled with the codes programmed.  There is no need to program the off code the unit will derive the off code from the on code.
 
 ```C
    mySwitch.setProtocol(1);
@@ -125,7 +125,7 @@ A nice range of low cost, high spec light switches. Make sure you purchase the m
  1. beeps Off code
  1. beeps Clear codes
 
-Its a bit confusing as the units can learn >1 code for each function e.g. you can have 3 different remotes all capable of powering on the switch! Useful perhaps, confusing definately ;)
+Its a bit confusing as the units can learn >1 code for each function e.g. you can have 3 different remotes all capable of powering on the switch! Useful perhaps, confusing definitely ;)
 
 ```C
     mySwitch.setProtocol(1);
