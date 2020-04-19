@@ -15,6 +15,7 @@
   * Brennenstuhl Comfort RCS 1000N - Protocol:1 / BitLength:24 - (Available from Amazon in different countries)
   * Globaltronics GT-FSI-07 / GT-9000 - Protocol:4 or 5 / BitLength:24 - (Available as "EasyHome Funksteckdosen-Set" about once a year from Aldi Süd)
   * Goodbay "Funksteckdose NK Funk II", available at ebay or amazon, details see [here](https://github.com/sui77/rc-switch/wiki/Codesend-to-Goodbay-Plugs).
+  * ELV Funk-Fernbedienung für elektronischen Gurtwickler, 433 MHz - Protocol:2 / BitLength:28 - ([Link](https://de.elv.com/elv-funk-fernbedienung-fuer-elektronischen-gurtwickler-433-mhz-250142?fs=3134509794))
 
 ## Italy
 
