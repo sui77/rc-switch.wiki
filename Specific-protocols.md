@@ -4,7 +4,7 @@ I recently purchased a patio/ terace glass roof with automatic, electronic rolle
 
      * [Alurollershutter offer](http://www.alurollershutter.com/e_productshow/?103-AC127-Hand-Held-RF-Transmitter-01-02-06-16-roller-shutter-remote-radio-emitters-103.html)
 
-     *[Torro.lv offer](https://torro.lv/pults-16-kan%C4%81ls-AC127-16-RF)
+     * [Torro.lv offer](https://torro.lv/pults-16-kan%C4%81ls-AC127-16-RF)
 
 
 * Gumax/ Tuinmaximaal uses a 65 bit code so you will need to amend the RCSwitch library (.h and .cpp) as described by Martin but with the RCSWITCH_MAX_CHANGES to 130 but in addition
