@@ -1,4 +1,10 @@
-I recently purchased a patio/ terace glass roof with automatic, electronic rollershutters from www.tuinmaximaal.nl. The vendor of the rollershutters is Gumax and they did not offer any integration into smart home. I have been using this series of articles to identify the protocol and codes to open, close and halt the rollershutters. Below some bullet points to consider when you are in the same situation
+I recently purchased a patio/ terace glass roof with automatic, electronic rollershutters from [Tuinmaximaal](https://www.tuinmaximaal.de/sonnenschutz). The vendor of the rollershutters is Gumax and they did not offer any integration into smart home. I have been using this series of articles to identify the protocol and codes to open, close and halt the rollershutters. Below some bullet points to consider when you are in the same situation
+
+* The motors of the rollershutters are from vendor [Gumax](https://gumax.com/), the remote appears to be a model with name AC127-16 433.92MHz transmitter, similar to the ones offered on following websites
+
+     * [Alurollershutter offer](http://www.alurollershutter.com/e_productshow/?103-AC127-Hand-Held-RF-Transmitter-01-02-06-16-roller-shutter-remote-radio-emitters-103.html)
+     *[Torro.lv offer](https://torro.lv/pults-16-kan%C4%81ls-AC127-16-RF)
+
 
 * Gumax/ Tuinmaximaal uses a 65 bit code so you will need to amend the RCSwitch library (.h and .cpp) as described by Martin but with the RCSWITCH_MAX_CHANGES to 130 but in addition
 * You will need to change RCSwitch.cpp to use an long long 1 integer(1LL) for the bit shift mechanism, see below
