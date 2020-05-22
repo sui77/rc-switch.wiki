@@ -3,6 +3,7 @@ I recently purchased a patio/ terace glass roof with automatic, electronic rolle
 * The motors of the rollershutters are from vendor [Gumax](https://gumax.com/), the remote appears to be a model with name AC127-16 433.92MHz transmitter, similar to the ones offered on following websites
 
      * [Alurollershutter offer](http://www.alurollershutter.com/e_productshow/?103-AC127-Hand-Held-RF-Transmitter-01-02-06-16-roller-shutter-remote-radio-emitters-103.html)
+
      *[Torro.lv offer](https://torro.lv/pults-16-kan%C4%81ls-AC127-16-RF)
 
 
