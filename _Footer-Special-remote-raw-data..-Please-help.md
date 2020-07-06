@@ -3,7 +3,7 @@ I made a quick and dirty fix as the MSB on my remote was always a one. I changed
 
 if (i == 64) this->transmit(protocol.one);
 
-`
+`for (int nRepeat = 0; nRepeat < nRepeatTransmit; nRepeat++) {
     for (int i = length-1; i >= 0; i--) {
       if (i == 64)
 	   this->transmit(protocol.one);  
@@ -12,4 +12,6 @@ if (i == 64) this->transmit(protocol.one);
       else
         this->transmit(protocol.zero);
     }
+    this->transmit(protocol.syncFactor);
+}
 `
