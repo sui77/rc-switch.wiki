@@ -52,3 +52,26 @@ I recently purchased a patio/ terace glass roof with automatic, electronic rolle
         // 10100011011010101011100011001001111111111111111100001011111101001
 
         mySwitch.send(23550854706872850409,65);
+
+-----
+
+##  65 bits in a 64 variable.
+
+I made it work with my Gumax, but had some issues. The long long is a 64 bit variable and the actual bitstream from the remote is 65. For me some codes worked and some it did not as the MSB (bit 65) was random (50% change).
+I made a quick and dirty fix as the MSB on my remote was always a one. I changed RCSwitch.cpp and send aways a one when the counter is at 64 (bit nr 65). This is not a really professional solution but it works for me:
+
+if (i == 64) this->transmit(protocol.one);
+
+RCSwitch.cpp approx line 510:
+
+
+    for (int i = length-1; i >= 0; i--) {
+      if (i == 64)
+	   this->transmit(protocol.one);  
+      else if (code & (1LL << i))
+        this->transmit(protocol.one);
+      else
+        this->transmit(protocol.zero);
+    }
+
+PS. I was not able to get the receiver working and used a digital scope to count the bits by hand. The codes were for me different than described above.
