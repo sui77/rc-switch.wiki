@@ -4,7 +4,7 @@ This library allows you to copy and clone the radio signals sent out and receive
 
 * Use the sample simple receiver sketch get details of the code your existing transmitter is sending.
 * Use this library and the sample send the sketch to recreate a transmission that is a copy of the signal sent by the original transmitter.
-* Once this is working you can use this as the basis for home automation. E.g. using Node-Red,  OpenHAS, Alexa etc
+* Once this is working you can use this as the basis for home automation. E.g. using Node-Red,  OpenHAB, Alexa etc
 
 **Send RC codes**
 
