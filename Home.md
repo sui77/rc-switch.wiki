@@ -19,3 +19,11 @@ Use the send example sketch.
 Find out what codes your remote is sending. Use your remote to control your Arduino.
 
 You need is an Arduino, ESP8266, etc, a 315/433MHz receiver. Use the simple/advanced receive demo example sketches.
+
+
+
+***
+
+## Wiring:
+[Send](https://web.archive.org/web/20151007014308/https://code.google.com/p/rc-switch/wiki/HowTo_Send)
+[Receive](https://web.archive.org/web/20151008125340/https://code.google.com/p/rc-switch/wiki/HowTo_Receive)
