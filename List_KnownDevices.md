@@ -33,7 +33,7 @@
   * Steffen POWER - Protocol:1 / BitLength: 24 / PulseLength: 310 - ([Link](https://www.steffen.ch/ProductContentPageServlet?key=GRUPPE&value=3550))
 
 ## Turkiye
-  * Perium: 3 Sockets + Remote - Protocol:1 / BitLength: 24 ([code example](https://codeberg.org/erdem/araba/src/branch/master/radyo2/verici6/verici6.ino))
+  * Perium: 3 Sockets + Remote - Protocol:1 / BitLength: 24 ([code example](https://codeberg.org/erdem/araba/src/branch/master/kaynak/radyo2/verici6/verici6.ino))
 
 ## UK
   * Energenie: 4 sockets + remote around £22 ([Link](https://www.amazon.co.uk/Energenie-Remote-Control-Sockets-Pack/dp/B004A7XGH8))
